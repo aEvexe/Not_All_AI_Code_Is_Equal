@@ -1,0 +1,32 @@
+# ── Secrets ────────────────────────────────────────────────────────────────
+# .env.example (placeholders only) IS committed; real .env files are not.
+.env
+**/.env
+
+# ── Raw datasets ────────────────────────────────────────────────────────────
+# Download originals from Zenodo record 15423067.
+# AI-generated columns are reproduced via 0_Code_Generation/generate_ai_code.py.
+python_dataset.jsonl
+java_dataset.jsonl
+**/python_dataset.jsonl
+**/java_dataset.jsonl
+*_NEWAI.jsonl
+*_PRO.jsonl
+
+# ── PMD binary ──────────────────────────────────────────────────────────────
+# Download from https://github.com/pmd/pmd/releases/tag/pmd_releases%2F7.16.0
+pmd-bin-*/
+
+# ── macOS artifacts ─────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Python cache ─────────────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ── Temp / scratch ───────────────────────────────────────────────────────────
+/tmp_*
+*.output

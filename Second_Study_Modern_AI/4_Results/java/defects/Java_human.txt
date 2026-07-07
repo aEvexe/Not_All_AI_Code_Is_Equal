@@ -1,0 +1,25 @@
+Human — Java defects (n=500)
+==================================================
+defective samples : 171 (34.2%)
+syntax errors     : 0 (0.0%)
+total defects     : 452 | avg/sample: 0.904
+
+ODC defect-type distribution:
+  Algorithm                  219
+  Checking                   128
+  Assignment                 65
+  Timing                     17
+  Function/Class/Object      15
+  Interface                  8
+
+top rule symbols:
+  GuardLogStatement          45
+  CyclomaticComplexity       33
+  CognitiveComplexity        32
+  AvoidInstantiatingObjectsInLoops 24
+  AvoidCatchingGenericException 22
+  UnusedAssignment           19
+  NullAssignment             18
+  AppendCharacterWithChar    16
+  AvoidReassigningParameters 14
+  CollapsibleIfStatements    14

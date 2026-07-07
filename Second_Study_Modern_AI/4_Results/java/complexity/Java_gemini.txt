@@ -1,0 +1,7 @@
+Gemini Pro — Java complexity (functions=575)
+==================================================
+  nloc                   avg=    8.29 min=    2 max=    66 std=7.62
+  ccn                    avg=    2.81 min=    1 max=    34 std=2.83
+  token_count            avg=   73.42 min=    6 max=   545 std=71.43
+  function_name_length   avg=   17.15 min=    1 max=    52 std=8.82
+  unique_tokens          5291

@@ -1,0 +1,6 @@
+pylint
+semgrep
+pandas
+openpyxl
+tiktoken
+lizard

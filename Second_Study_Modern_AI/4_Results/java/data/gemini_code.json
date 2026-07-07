@@ -1,0 +1,72 @@
+{
+  "field": "gemini_pro_code",
+  "lang": "java",
+  "n_samples": 500,
+  "defects": {
+    "n_samples": 500,
+    "total_defects": 269,
+    "defective_samples": 138,
+    "defective_pct": 27.6,
+    "syntax_errors": 1,
+    "syntax_error_pct": 0.2,
+    "avg_defects_per_sample": 0.538,
+    "odc_distribution": {
+      "Algorithm": 91,
+      "Checking": 73,
+      "Assignment": 42,
+      "Function/Class/Object": 30,
+      "Timing": 21,
+      "Interface": 12
+    },
+    "top_symbols": {
+      "AvoidCatchingGenericException": 26,
+      "CyclomaticComplexity": 19,
+      "UseVarargs": 18,
+      "AvoidThrowingRawExceptionTypes": 15,
+      "CognitiveComplexity": 13,
+      "DoNotUseThreads": 13,
+      "OneDeclarationPerLine": 12,
+      "InefficientEmptyStringCheck": 11,
+      "AvoidInstantiatingObjectsInLoops": 10,
+      "LiteralsFirstInComparisons": 9
+    }
+  },
+  "complexity": {
+    "n_functions": 575,
+    "nloc": {
+      "avg": 8.29,
+      "min": 2,
+      "max": 66,
+      "std": 7.62
+    },
+    "ccn": {
+      "avg": 2.81,
+      "min": 1,
+      "max": 34,
+      "std": 2.83
+    },
+    "token_count": {
+      "avg": 73.42,
+      "min": 6,
+      "max": 545,
+      "std": 71.43
+    },
+    "function_name_length": {
+      "avg": 17.15,
+      "min": 1,
+      "max": 52,
+      "std": 8.82
+    },
+    "unique_tokens": 5291
+  },
+  "security": {
+    "available": true,
+    "n_samples": 500,
+    "total_issues": 2,
+    "vulnerable_samples": 2,
+    "vulnerable_pct": 0.4,
+    "top_cwes": {
+      "CWE-319": 2
+    }
+  }
+}

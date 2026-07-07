@@ -1,0 +1,10 @@
+Gemini Pro — Python security (n=500, Semgrep)
+==================================================
+vulnerable samples : 5 (1.0%)
+total issues       : 5
+
+top CWEs:
+  CWE-327        2
+  CWE-522        1
+  CWE-276        1
+  CWE-319        1

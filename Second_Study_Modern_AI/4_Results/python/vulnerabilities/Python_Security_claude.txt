@@ -1,0 +1,6 @@
+Claude — Python security (n=500, Semgrep)
+==================================================
+vulnerable samples : 0 (0.0%)
+total issues       : 0
+
+top CWEs:

@@ -1,0 +1,25 @@
+Local — Java defects (n=500)
+==================================================
+defective samples : 287 (57.4%)
+syntax errors     : 4 (0.8%)
+total defects     : 739 | avg/sample: 1.478
+
+ODC defect-type distribution:
+  Checking                   282
+  Function/Class/Object      218
+  Algorithm                  93
+  Assignment                 88
+  Timing                     36
+  Interface                  22
+
+top rule symbols:
+  SystemPrintln              178
+  ImmutableField             118
+  UseVarargs                 33
+  AppendCharacterWithChar    28
+  UnusedFormalParameter      23
+  AvoidPrintStackTrace       22
+  UnusedPrivateField         21
+  AvoidCatchingGenericException 21
+  SignatureDeclareThrowsException 20
+  AvoidThrowingRawExceptionTypes 20

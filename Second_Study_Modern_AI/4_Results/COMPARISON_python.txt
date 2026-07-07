@@ -1,0 +1,39 @@
+
+============================================================
+  HUMAN vs AI — PYTHON  (* = significant vs human, p<0.05)
+============================================================
+authors: human, claude, gemini_pro, local
+
+### DEFECTS
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+samples                    500           500           500           500
+% defective              58.6%        40.0%*        30.6%*        41.8%*
+defects/sample            1.54         1.034           0.5         0.792
+% syntax err              1.6%          1.6%          0.0%          0.2%
+  Algorithm                139            83            29            83
+  Interface                443           245            92            73
+  Assignment               114           112            75           108
+  Checking                  68            67            40            60
+  Function/Class             6            10            14            72
+
+### COMPLEXITY  (avg; * = sig. vs human)
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+NLOC                      13.3        13.14          6.44*         7.22*
+cyclomatic                4.06         4.18          2.54*         2.61*
+tokens                  152.13       145.44         68.79*        82.69*
+name len                 14.98        16.42*        16.37*        17.36*
+# functions                532           630           559           666
+
+### SECURITY
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+% vulnerable              0.8%         0.0%*         1.0%          0.6% 
+total issues                 4             0             5             4
+
+### CONCLUSIONS (vs Human baseline)
+  • claude: fewer defective samples (40.0% vs 58.6%, significant); more complex (CCN 4.18 vs 4.06); fewer vulnerabilities (0.0% vs 0.8%)
+  • gemini_pro: fewer defective samples (30.6% vs 58.6%, n.s.); simpler (CCN 2.54 vs 4.06); more vulnerabilities (1.0% vs 0.8%)
+  • local: fewer defective samples (41.8% vs 58.6%, significant); simpler (CCN 2.61 vs 4.06); fewer vulnerabilities (0.6% vs 0.8%)
+

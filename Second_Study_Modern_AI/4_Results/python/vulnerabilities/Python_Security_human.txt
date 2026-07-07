@@ -1,0 +1,8 @@
+Human — Python security (n=500, Semgrep)
+==================================================
+vulnerable samples : 4 (0.8%)
+total issues       : 4
+
+top CWEs:
+  CWE-327        3
+  CWE-276        1

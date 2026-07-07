@@ -1,0 +1,24 @@
+Gemini Pro — Python defects (n=500)
+==================================================
+defective samples : 153 (30.6%)
+syntax errors     : 0 (0.0%)
+total defects     : 250 | avg/sample: 0.5
+
+ODC defect-type distribution:
+  Interface                  92
+  Assignment                 75
+  Checking                   40
+  Algorithm                  29
+  Function/Class/Object      14
+
+top rule symbols:
+  unused-argument            64
+  protected-access           47
+  broad-exception-caught     19
+  unspecified-encoding       15
+  too-few-public-methods     13
+  too-many-arguments         12
+  too-many-positional-arguments 12
+  no-else-return             10
+  raise-missing-from         8
+  missing-timeout            8

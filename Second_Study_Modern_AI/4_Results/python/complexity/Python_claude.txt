@@ -1,0 +1,7 @@
+Claude — Python complexity (functions=630)
+==================================================
+  nloc                   avg=   13.14 min=    2 max=   130 std=13.3
+  ccn                    avg=    4.18 min=    1 max=    34 std=4.1
+  token_count            avg=  145.44 min=    8 max=  1302 std=157.21
+  function_name_length   avg=   16.42 min=    2 max=    55 std=8.24
+  unique_tokens          8829

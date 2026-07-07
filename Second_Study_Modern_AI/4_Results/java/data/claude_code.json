@@ -1,0 +1,72 @@
+{
+  "field": "claude_code",
+  "lang": "java",
+  "n_samples": 500,
+  "defects": {
+    "n_samples": 500,
+    "total_defects": 527,
+    "defective_samples": 189,
+    "defective_pct": 37.8,
+    "syntax_errors": 5,
+    "syntax_error_pct": 1.0,
+    "avg_defects_per_sample": 1.054,
+    "odc_distribution": {
+      "Algorithm": 246,
+      "Checking": 113,
+      "Assignment": 68,
+      "Function/Class/Object": 43,
+      "Timing": 43,
+      "Interface": 14
+    },
+    "top_symbols": {
+      "CyclomaticComplexity": 41,
+      "AppendCharacterWithChar": 33,
+      "CognitiveComplexity": 28,
+      "AvoidInstantiatingObjectsInLoops": 25,
+      "ConsecutiveAppendsShouldReuse": 25,
+      "AvoidThrowingRawExceptionTypes": 24,
+      "AvoidCatchingGenericException": 23,
+      "UseVarargs": 15,
+      "EmptyCatchBlock": 14,
+      "AssignmentInOperand": 14
+    }
+  },
+  "security": {
+    "available": true,
+    "n_samples": 500,
+    "total_issues": 2,
+    "vulnerable_samples": 1,
+    "vulnerable_pct": 0.2,
+    "top_cwes": {
+      "CWE-89": 2
+    }
+  },
+  "complexity": {
+    "n_functions": 831,
+    "nloc": {
+      "avg": 10.73,
+      "min": 1,
+      "max": 73,
+      "std": 10.27
+    },
+    "ccn": {
+      "avg": 3.04,
+      "min": 1,
+      "max": 34,
+      "std": 3.26
+    },
+    "token_count": {
+      "avg": 86.52,
+      "min": 7,
+      "max": 649,
+      "std": 92.07
+    },
+    "function_name_length": {
+      "avg": 20.69,
+      "min": 1,
+      "max": 58,
+      "std": 10.88
+    },
+    "unique_tokens": 6504
+  }
+}

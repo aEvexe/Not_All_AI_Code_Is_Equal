@@ -1,0 +1,119 @@
+% ============================================================================
+% paper_preview_standalone.tex  —  ALL-IN-ONE preview of the study results.
+%
+% HOW TO USE (Overleaf, no install needed):
+%   1. overleaf.com -> New Project -> Blank Project.
+%   2. Replace main.tex's content with THIS whole file.
+%   3. Drag ONLY  fig_odc_distribution.png  into the project's file list.
+%   4. Recompile.  Done — all 3 tables + figure render.
+%
+% The tables are written directly below (no \input), so nothing else to upload.
+% ============================================================================
+\documentclass[10pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage[table]{xcolor}   % [table] enables \rowcolor / \cellcolor
+\usepackage{graphicx}
+\usepackage{caption}
+
+% --- custom palette (distinct from the original study's blue/red) -----------
+\definecolor{best}{HTML}{0F766E}     % teal  = best / safest
+\definecolor{worst}{HTML}{C2410C}    % burnt orange = worst
+\definecolor{headbg}{HTML}{334155}   % slate header background
+\definecolor{pyband}{HTML}{EEF4F3}   % faint cool tint for Python rows
+\definecolor{jvband}{HTML}{FAF6F1}   % faint warm tint for Java rows
+\newcommand{\best}[1]{\textcolor{best}{\textbf{#1}}}
+\newcommand{\worst}[1]{\textcolor{worst}{\textbf{#1}}}
+\newcommand{\hd}[1]{\textcolor{white}{\textbf{#1}}}  % header cell
+\renewcommand{\arraystretch}{1.25}
+
+\title{Human vs.\ AI-Generated Code: Results Preview}
+\author{Replication study --- Human, Claude, Gemini Pro, Qwen-local}
+\date{}
+
+\begin{document}
+\maketitle
+
+\noindent This preview compiles the three result tables and the ODC defect-type
+figure produced by the analysis pipeline ($n=500$ tasks per language; authors:
+Human, Claude Opus~4.8, Gemini~2.5~Pro, Qwen2.5-Coder-14B local).
+
+\bigskip
+
+% ---------------------------------------------------------------- Table I
+\begin{table}[t]
+\centering
+\caption{Defect statistics by language and code author (n=500). \textcolor{best}{\textbf{Teal}}=best, \textcolor{worst}{\textbf{orange}}=worst.}
+\begin{tabular}{llrrr}
+\toprule
+\rowcolor{headbg} \hd{Language} & \hd{Author} & \hd{Defective} & \hd{Incorrect} & \hd{Total} \\
+\rowcolor{headbg} & & \hd{Samples} & \hd{Samples} & \hd{Defects} \\
+\midrule
+\rowcolor{pyband} & \worst{Human}      & \worst{293} & \worst{8}  & \worst{770} \\
+\rowcolor{pyband} & Claude             & 200         & \worst{8}  & 517 \\
+\rowcolor{pyband} & \best{Gemini Pro}  & \best{153}  & \best{0}   & \best{250} \\
+\rowcolor{pyband} \multirow{-4}{*}{Python} & Qwen-local & 209 & 1 & 396 \\
+\midrule
+\rowcolor{jvband} & Human              & 171         & \best{0}   & 452 \\
+\rowcolor{jvband} & Claude             & 189         & \worst{5}  & 527 \\
+\rowcolor{jvband} & \best{Gemini Pro}  & \best{138}  & 1          & \best{269} \\
+\rowcolor{jvband} \multirow{-4}{*}{Java} & \worst{Qwen-local} & \worst{287} & 4 & \worst{739} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------- Table II
+\begin{table}[t]
+\centering
+\caption{Security vulnerability statistics by language and author (n=500, Semgrep). \textcolor{best}{\textbf{Teal}}=safest, \textcolor{worst}{\textbf{orange}}=worst.}
+\begin{tabular}{llrrr}
+\toprule
+\rowcolor{headbg} \hd{Language} & \hd{Author} & \hd{Vulnerable} & \hd{Unique} & \hd{Total} \\
+\rowcolor{headbg} & & \hd{Samples} & \hd{CWEs} & \hd{Issues} \\
+\midrule
+\rowcolor{pyband} & Human               & 4           & 2           & 4 \\
+\rowcolor{pyband} & \best{Claude}       & \best{0}    & \best{0}    & \best{0} \\
+\rowcolor{pyband} & \worst{Gemini Pro}  & \worst{5}   & \worst{4}   & \worst{5} \\
+\rowcolor{pyband} \multirow{-4}{*}{Python} & Qwen-local & 3 & 1 & 4 \\
+\midrule
+\rowcolor{jvband} & \best{Human}        & \best{1}    & \best{1}    & \best{2} \\
+\rowcolor{jvband} & \best{Claude}       & \best{1}    & \best{1}    & \best{2} \\
+\rowcolor{jvband} & Gemini Pro          & 2           & \best{1}    & \best{2} \\
+\rowcolor{jvband} \multirow{-4}{*}{Java} & \worst{Qwen-local} & \worst{2} & \worst{2} & \worst{2} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------- Table III
+\begin{table}[t]
+\centering
+\caption{Structural complexity metrics by language and author (n=500). \textbf{Bold}=highest per metric. NLOC=lines of code, CCN=cyclomatic complexity, TC=token count, FNL=function-name length, UT=unique tokens.}
+\begin{tabular}{llrrrrr}
+\toprule
+\rowcolor{headbg} \hd{Language} & \hd{Author} & \hd{Avg. NLOC} & \hd{Avg. CCN} & \hd{Avg. TC} & \hd{Avg. FNL} & \hd{UT} \\
+\midrule
+\rowcolor{pyband} & Human      & \textbf{13.30} & \textbf{4.06} & \textbf{152.13} & 14.98          & \textbf{9,100} \\
+\rowcolor{pyband} & Claude     & 13.14          & 4.18          & 145.44          & 16.42          & 8,829 \\
+\rowcolor{pyband} & Gemini Pro &  6.44          & 2.54          &  68.79          & 16.37          & 5,889 \\
+\rowcolor{pyband} \multirow{-4}{*}{Python} & Qwen-local & 7.22 & 2.61 & 82.69 & \textbf{17.36} & 6,866 \\
+\midrule
+\rowcolor{jvband} & Human      & \textbf{13.77} & \textbf{3.57} & \textbf{122.71} & 13.97          & \textbf{7,304} \\
+\rowcolor{jvband} & Claude     & 10.73          & 3.04          &  86.52          & 20.69          & 6,504 \\
+\rowcolor{jvband} & Gemini Pro &  8.29          & 2.81          &  73.42          & 17.15          & 5,291 \\
+\rowcolor{jvband} \multirow{-4}{*}{Java} & Qwen-local & 6.76 & 2.00 & 60.19 & \textbf{26.72} & 5,913 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------- Figure 1
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_odc_distribution.png}
+\caption{Distribution of defects across the six Orthogonal Defect
+Classification (ODC) categories, by code author. Top: Python. Bottom: Java.}
+\label{fig:odc}
+\end{figure}
+
+\end{document}

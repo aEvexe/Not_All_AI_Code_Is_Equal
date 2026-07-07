@@ -1,0 +1,24 @@
+Human — Python defects (n=500)
+==================================================
+defective samples : 293 (58.6%)
+syntax errors     : 8 (1.6%)
+total defects     : 770 | avg/sample: 1.54
+
+ODC defect-type distribution:
+  Interface                  443
+  Algorithm                  139
+  Assignment                 114
+  Checking                   68
+  Function/Class/Object      6
+
+top rule symbols:
+  protected-access           383
+  unused-argument            41
+  no-else-return             38
+  unused-variable            26
+  raise-missing-from         21
+  too-many-locals            19
+  redefined-builtin          16
+  too-many-arguments         16
+  too-many-positional-arguments 16
+  too-many-branches          14

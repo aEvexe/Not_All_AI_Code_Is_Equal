@@ -1,0 +1,7 @@
+Local — Python security (n=500, Semgrep)
+==================================================
+vulnerable samples : 3 (0.6%)
+total issues       : 4
+
+top CWEs:
+  CWE-78         4

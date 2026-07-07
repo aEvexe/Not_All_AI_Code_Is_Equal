@@ -1,0 +1,25 @@
+Gemini Pro — Java defects (n=500)
+==================================================
+defective samples : 138 (27.6%)
+syntax errors     : 1 (0.2%)
+total defects     : 269 | avg/sample: 0.538
+
+ODC defect-type distribution:
+  Algorithm                  91
+  Checking                   73
+  Assignment                 42
+  Function/Class/Object      30
+  Timing                     21
+  Interface                  12
+
+top rule symbols:
+  AvoidCatchingGenericException 26
+  CyclomaticComplexity       19
+  UseVarargs                 18
+  AvoidThrowingRawExceptionTypes 15
+  CognitiveComplexity        13
+  DoNotUseThreads            13
+  OneDeclarationPerLine      12
+  InefficientEmptyStringCheck 11
+  AvoidInstantiatingObjectsInLoops 10
+  LiteralsFirstInComparisons 9

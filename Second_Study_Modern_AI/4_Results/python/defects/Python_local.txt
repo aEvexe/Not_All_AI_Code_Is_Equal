@@ -1,0 +1,24 @@
+Local — Python defects (n=500)
+==================================================
+defective samples : 209 (41.8%)
+syntax errors     : 1 (0.2%)
+total defects     : 396 | avg/sample: 0.792
+
+ODC defect-type distribution:
+  Assignment                 108
+  Algorithm                  83
+  Interface                  73
+  Function/Class/Object      72
+  Checking                   60
+
+top rule symbols:
+  no-else-return             52
+  unused-argument            52
+  too-few-public-methods     39
+  unused-variable            34
+  redefined-outer-name       33
+  unspecified-encoding       24
+  no-member                  20
+  missing-timeout            14
+  protected-access           14
+  broad-exception-caught     13

@@ -1,0 +1,72 @@
+{
+  "field": "human_code",
+  "lang": "python",
+  "n_samples": 500,
+  "security": {
+    "available": true,
+    "n_samples": 500,
+    "total_issues": 4,
+    "vulnerable_samples": 4,
+    "vulnerable_pct": 0.8,
+    "top_cwes": {
+      "CWE-327": 3,
+      "CWE-276": 1
+    }
+  },
+  "defects": {
+    "n_samples": 500,
+    "total_defects": 770,
+    "defective_samples": 293,
+    "defective_pct": 58.6,
+    "syntax_errors": 8,
+    "syntax_error_pct": 1.6,
+    "avg_defects_per_sample": 1.54,
+    "odc_distribution": {
+      "Interface": 443,
+      "Algorithm": 139,
+      "Assignment": 114,
+      "Checking": 68,
+      "Function/Class/Object": 6
+    },
+    "top_symbols": {
+      "protected-access": 383,
+      "unused-argument": 41,
+      "no-else-return": 38,
+      "unused-variable": 26,
+      "raise-missing-from": 21,
+      "too-many-locals": 19,
+      "redefined-builtin": 16,
+      "too-many-arguments": 16,
+      "too-many-positional-arguments": 16,
+      "too-many-branches": 14
+    }
+  },
+  "complexity": {
+    "n_functions": 532,
+    "nloc": {
+      "avg": 13.3,
+      "min": 2,
+      "max": 150,
+      "std": 14.65
+    },
+    "ccn": {
+      "avg": 4.06,
+      "min": 1,
+      "max": 35,
+      "std": 3.99
+    },
+    "token_count": {
+      "avg": 152.13,
+      "min": 14,
+      "max": 1917,
+      "std": 197.29
+    },
+    "function_name_length": {
+      "avg": 14.98,
+      "min": 2,
+      "max": 62,
+      "std": 8.23
+    },
+    "unique_tokens": 9337
+  }
+}

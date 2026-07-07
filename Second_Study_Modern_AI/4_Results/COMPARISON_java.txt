@@ -1,0 +1,39 @@
+
+============================================================
+  HUMAN vs AI — JAVA  (* = significant vs human, p<0.05)
+============================================================
+authors: human, claude, gemini_pro, local
+
+### DEFECTS
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+samples                    500           500           500           500
+% defective              34.2%        37.8%         27.6%*        57.4%*
+defects/sample           0.904         1.054         0.538         1.478
+  Algorithm                219           246            91            93
+  Interface                  8            14            12            22
+  Assignment                65            68            42            88
+  Checking                 128           113            73           282
+  Function/Class            15            43            30           218
+  Timing                    17            43            21            36
+
+### COMPLEXITY  (avg; * = sig. vs human)
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+NLOC                     13.77        10.73*         8.29*         6.76*
+cyclomatic                3.57         3.04*         2.81*          2.0*
+tokens                  122.71        86.52*        73.42*        60.19*
+name len                 13.97        20.69*        17.15*        26.72*
+# functions                513           831           575           997
+
+### SECURITY
+                         human        claude    gemini_pro         local
+------------------------------------------------------------------------
+% vulnerable              0.2%         0.2%          0.4%          0.4% 
+total issues                 2             2             2             2
+
+### CONCLUSIONS (vs Human baseline)
+  • claude: more defective samples (37.8% vs 34.2%, n.s.); simpler (CCN 3.04 vs 3.57); more vulnerabilities (0.2% vs 0.2%)
+  • gemini_pro: fewer defective samples (27.6% vs 34.2%, significant); simpler (CCN 2.81 vs 3.57); more vulnerabilities (0.4% vs 0.2%)
+  • local: more defective samples (57.4% vs 34.2%, significant); simpler (CCN 2.0 vs 3.57); more vulnerabilities (0.4% vs 0.2%)
+

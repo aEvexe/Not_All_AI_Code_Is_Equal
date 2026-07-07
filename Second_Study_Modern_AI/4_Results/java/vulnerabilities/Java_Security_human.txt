@@ -1,0 +1,7 @@
+Human — Java security (n=500, Semgrep)
+==================================================
+vulnerable samples : 1 (0.2%)
+total issues       : 2
+
+top CWEs:
+  CWE-89         2

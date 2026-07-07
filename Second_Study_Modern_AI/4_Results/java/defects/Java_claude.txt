@@ -1,0 +1,25 @@
+Claude — Java defects (n=500)
+==================================================
+defective samples : 189 (37.8%)
+syntax errors     : 5 (1.0%)
+total defects     : 527 | avg/sample: 1.054
+
+ODC defect-type distribution:
+  Algorithm                  246
+  Checking                   113
+  Assignment                 68
+  Function/Class/Object      43
+  Timing                     43
+  Interface                  14
+
+top rule symbols:
+  CyclomaticComplexity       41
+  AppendCharacterWithChar    33
+  CognitiveComplexity        28
+  AvoidInstantiatingObjectsInLoops 25
+  ConsecutiveAppendsShouldReuse 25
+  AvoidThrowingRawExceptionTypes 24
+  AvoidCatchingGenericException 23
+  UseVarargs                 15
+  EmptyCatchBlock            14
+  AssignmentInOperand        14

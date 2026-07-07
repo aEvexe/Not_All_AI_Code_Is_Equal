@@ -1,0 +1,24 @@
+Claude — Python defects (n=500)
+==================================================
+defective samples : 200 (40.0%)
+syntax errors     : 8 (1.6%)
+total defects     : 517 | avg/sample: 1.034
+
+ODC defect-type distribution:
+  Interface                  245
+  Assignment                 112
+  Algorithm                  83
+  Checking                   67
+  Function/Class/Object      10
+
+top rule symbols:
+  protected-access           186
+  unused-argument            45
+  broad-exception-caught     34
+  unused-variable            29
+  too-many-locals            26
+  no-else-return             20
+  too-many-branches          17
+  too-many-arguments         17
+  too-many-positional-arguments 17
+  unspecified-encoding       15

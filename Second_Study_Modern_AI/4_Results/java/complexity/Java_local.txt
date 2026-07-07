@@ -1,0 +1,7 @@
+Local — Java complexity (functions=997)
+==================================================
+  nloc                   avg=    6.76 min=    1 max=    34 std=5.08
+  ccn                    avg=     2.0 min=    1 max=    16 std=1.7
+  token_count            avg=   60.19 min=   10 max=   415 std=52.51
+  function_name_length   avg=   26.72 min=    4 max=    64 std=9.95
+  unique_tokens          5913

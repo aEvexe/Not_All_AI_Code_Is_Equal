@@ -1,0 +1,8 @@
+Local — Java security (n=500, Semgrep)
+==================================================
+vulnerable samples : 2 (0.4%)
+total issues       : 2
+
+top CWEs:
+  CWE-319        1
+  CWE-89         1

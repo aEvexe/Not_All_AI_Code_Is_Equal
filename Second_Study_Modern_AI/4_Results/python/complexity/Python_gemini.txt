@@ -1,0 +1,7 @@
+Gemini Pro — Python complexity (functions=559)
+==================================================
+  nloc                   avg=    6.44 min=    2 max=    39 std=5.5
+  ccn                    avg=    2.54 min=    1 max=    17 std=2.01
+  token_count            avg=   68.79 min=    8 max=   709 std=73.71
+  function_name_length   avg=   16.37 min=    2 max=    59 std=6.88
+  unique_tokens          5889
